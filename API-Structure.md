@@ -13,7 +13,7 @@ Any code called outside of the `jarcode.consoles.api` package is not guaranteed 
 
 ### Internals:
 
-It is not recommended to use internal classes. They can change and have scarce documentation. Regardless, here's a brief overview:
+It is not recommended to use internal classes. They can change and have terrible documentation. Regardless, here's a brief overview:
 
 - A `ManagedConsole` is a `ConsoleRenderer` that is simply managed by `ConsoleHandler`.
 
