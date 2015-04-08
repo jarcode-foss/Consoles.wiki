@@ -70,7 +70,7 @@ This registers a listener that logs a message when the player interacts with the
 			colors[index] = (byte) (random.nextInt(139) + 4);
 	})
 
-This registers _construction_ code, which is ran when the component is instantiated. In this lambda, we select four random colors and store them in the `colors` byte array. There are 139 colors for maps in minecraft, and they are offset 
+This registers _construction_ code, which is ran when the component is instantiated. In this lambda, we select four random colors and store them in the `colors` byte array. There are 139 colors for maps in minecraft, and they are offset by 4.
 
 	.painter((g, context) -> {
 		for (int x = 0; x < g.getWidth(); x++) {
@@ -91,3 +91,5 @@ Once you've created your new custom component, you can add it to the console by 
     console.getCanvas().putComponent(10, 20, comp);
 
 This would place your new component at (10, 20) on your console, all you need to call is `console.repaint()`, and you're good to go!
+
+Alternatively, you can extend `CustomComponent` or `CustomContainer` to be able to just override methods instead, but these just internally call a component builder when they are added to a canvas, so they do the same thing with more code.
