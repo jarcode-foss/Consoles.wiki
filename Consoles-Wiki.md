@@ -1,5 +1,3 @@
-# Consoles Wiki
-
 ### Installation
 
 Installation on normal servers is as simple, you don't have to configure anything.
