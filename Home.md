@@ -7,3 +7,5 @@ For servers linked with BungeeCord, you will need to set `bungee-forward` in the
 ### Developers
 
 **[[API Overview|API-Overview]]**
+
+**[[API Structure|API-Structure]]**
