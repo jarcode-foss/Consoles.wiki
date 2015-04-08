@@ -92,4 +92,6 @@ Once you've created your new custom component, you can add it to the console by 
 
 This would place your new component at (10, 20) on your console, all you need to call is `console.repaint()`, and you're good to go!
 
-Alternatively, you can extend `CustomComponent` or `CustomContainer` to be able to just override methods instead, but these just internally call a component builder when they are added to a canvas, so they do the same thing with more code.
+### Alternative component and container creation
+
+You can just extend `CustomComponent` or `CustomContainer` to be able to override methods instead, but these just internally call a component builder when they are added to a canvas, so they do the same thing with more code.
