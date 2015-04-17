@@ -34,3 +34,37 @@ Dialogs are quite simple to use:
 
 And a dialog with the given text with open, with a button that prints `OK` and will close the dialog when it is clicked.
 
+## Filesystem Programming
+
+Filesystem access is extremely simple. You can write and read from files, query folders, and delete blocks on the filesystem.
+
+Files and folders are _objects_ in Lua, so you have to retrieve an object of the file or folder in interest if you want to do something with it. There's a few ways to do this:
+
+- `resolveFile(string)` attempts to find a file from the current or root directory.
+- `resolveFolder(string)` same thing, except instead tries to resolve a folder.
+- `touch(string)` creates a new file and returns it, if it exists
+- `mkdir(string)` creates a new directory and returns it
+
+All of the operations will return `nil` if they fail in any way. If they succeed, they will return a _filsystem block_ object that is either a file or folder. They have the following functions:
+
+blocks (folders and files): 
+
+- `delete()` - deletes the block
+- `getPath()` - returns the path to the block
+
+files (IO is encoded in UTF-8):
+
+- `append(string)` - appends the given text to the file
+- `write(string)` - replaces the file contents with the given text
+- `read()` - reads the file contents into a string
+
+folders:
+
+- `list()` - returns an array of names of files and folders contained in this folder
+- `files()` - returns file objects for all the files in this folder (ignores folders)
+
+You would perform these operations on the blocks using the `:` operator in Lua, like `file:write("Hello World!")`
+
+## Reflection
+
+Currently, reflection is minimal. If you want, you can get a list of registered functions from the function pool using `reflect()` (returns a string array).
