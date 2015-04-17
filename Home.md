@@ -11,7 +11,9 @@ To create a computer, you will need to craft it. The recipe looks like this:
     1 | 2 | 3
     --|---|--
     S | S | S
+    --|---|--
     D | R | D
+    --|---|--
     S | S | S
     
     S = stone block
