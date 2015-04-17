@@ -9,9 +9,9 @@ For servers linked with BungeeCord, you will need to set `bungee-forward` in the
 To create a computer, you will need to craft it. The recipe looks like this:
 
     S | S | S
-    - + - + -
+   ---|---|---
     D | R | D
-    - + - + -
+   ---|---|---
     S | S | S
     
     S = stone block
