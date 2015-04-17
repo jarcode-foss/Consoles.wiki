@@ -7,6 +7,7 @@ For servers linked with BungeeCord, you will need to set `bungee-forward` in the
 ### Players
 
 - **[[Text Editing|Text-Editor]]**
+
 - **[[Computer Programming|Programming-with-lua]]**
 
 ### Developers
