@@ -49,6 +49,10 @@ This sets the first redstone block to active (redstone), and the second one to i
 
 You can see how many redstone blocks you have hooked up by using `redstoneLength()`
 
+## Waiting
+
+Sometimes you'll want to wait a while before executing another task. If you want to do this, you can use `sleep(integer)`, like `sleep(100)` to sleep for 100 miliseconds. Note that there is a minimum sleep period of ~10ms, and that the sleep isn't guaranteed to be very accurate (depends on the server OS).
+
 ## Filesystem Programming
 
 Filesystem access is extremely simple. You can write and read from files, query folders, and delete blocks on the filesystem.
