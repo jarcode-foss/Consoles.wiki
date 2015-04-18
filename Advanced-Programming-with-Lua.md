@@ -14,7 +14,7 @@ Where `index` is the index of the screen session you want to bind to. This will 
 
 The `buffer` object that is returned is your way of interacting with this component. There's multiple functions you can use from it:
 
-- `buffer:update(frame)` Sets the frame of this buffer and updates the component. More on this later.
+- `buffer:update(frame)` Sets the frame of this buffer and updates the component. More on this below.
 
 - `buffer:poll()` Reads text input from this component, similar to the global `read()` function, except it only reads the text that has been already sent. It will return `nil` if no text has been added since the last time it was polled.
 
