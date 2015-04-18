@@ -34,6 +34,21 @@ Dialogs are quite simple to use:
 
 And a dialog with the given text with open, with a button that prints `OK` and will close the dialog when it is clicked.
 
+## Redstone
+
+Redstone is relatively simple to setup, but this is the programming section, so we're going to have to program for it!
+
+First off, you will need to place a block of redstone somewhere behind the computer. Once you do that, the computer can use that for an output with the redstone functions, by turning it to glass and then back to redstone.
+
+Then you can set the output of various redstone outputs. If you have multiple redstone blocks behind your computer, that's fine, they just have different _indexes_. Here's what that means:
+
+    redstone(0, true)
+    redstone(1, false)
+
+This sets the first redstone block to active (redstone), and the second one to inactive (glass). The first redstone block will always start at zero, and the next blocks always incrementing up by one.
+
+You can see how many redstone blocks you have hooked up by using `redstoneLength()`
+
 ## Filesystem Programming
 
 Filesystem access is extremely simple. You can write and read from files, query folders, and delete blocks on the filesystem.
