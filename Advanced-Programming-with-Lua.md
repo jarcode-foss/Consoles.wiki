@@ -18,7 +18,7 @@ The `buffer` object that is returned is your way of interacting with this compon
 
 - `buffer:poll()` Reads text input from this component, similar to the global `read()` function, except it only reads the text that has been already sent. It will return `nil` if no text has been added since the last time it was polled.
 
-- `buffer:pollCoords()` Reads an `interaction` object from the buffer. This object has a `x()`, y()`, and `name()` method to get the x coordinate, y coordinate, and the name of the player who interacted, respectively.`nil` is returned if the buffer has not been interacted since the last time is was polled, and should be called in a loop until `nil` is returned from `pollCoords()`.
+- `buffer:pollCoords()` Reads an `interaction` object from the buffer. This object has a `x()`, `y()`, and `name()` method to get the x coordinate, y coordinate, and the name of the player who interacted, respectively.`nil` is returned if the buffer has not been interacted since the last time is was polled, and should be called in a loop until `nil` is returned from `pollCoords()`.
 
 - `buffer:destroy()` Destroys the buffer and frees the screen index it belonged to. You do not need to do this at the end of your program, it will do this for you.
 
