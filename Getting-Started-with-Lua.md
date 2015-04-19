@@ -2,7 +2,7 @@ In Consoles, there's programmable computers that have a very simple Lua API and 
 
 To start programming, make a computer, and place it down. Create a file using the following:
 
-    admin@test-0:/home/admin$ touch myprogram
+    admin@test-0:/home/admin$ **touch myprogram**
 
 Then you can open up an editor for your new file:
 
