@@ -16,7 +16,7 @@ Once you've got that, you can place down the computer wherever you want, and sta
 
 ### Computer Programming
 
-Check out **[[Getting Started with Lua|Getting-Started-with-Lua]]** for learning how to program computers in Consoles.
+Check out [[Getting Started with Lua|Getting-Started-with-Lua]] for learning how to program computers in Consoles.
 
 ### Server Owners
 
