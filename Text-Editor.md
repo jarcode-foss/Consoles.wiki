@@ -11,5 +11,9 @@ There's a handful of other commands:
 - `/-Q` quits without saving
 - `/-u` scrolls up by two lines
 - `/-d` scrolls down by two lines
+- `/-U` scrolls to the top of the file
+- `/-D` scrolls to the bottom of the file
+- `/-s` adds a space
+- `/-t` adds four spaces (tab)
 
 That's pretty much it!
