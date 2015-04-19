@@ -1,19 +1,19 @@
-- **[[Home|Home]]**
+**[[Home|Home]]**
 
-### Players
+## Players
 
-- **[[Getting Started with Lua|Getting-Started-with-Lua]]**
+**[[Getting Started with Lua|Getting-Started-with-Lua]]**
 
-- **[[Lua Functions|Lua-Functions]]**
+**[[Lua Functions|Lua-Functions]]**
 
-- **[[Text Editing|Text-Editor]]**
+**[[Text Editing|Text-Editor]]**
 
-- **[[Graphics Programming|Graphics-with-Lua]]**
+**[[Graphics Programming|Graphics-with-Lua]]**
 
-### Developers
+## Developers
 
-- **[[API Overview|API-Overview]]**
+**[[API Overview|API-Overview]]**
 
-- **[[API Structure|API-Structure]]**
+**[[API Structure|API-Structure]]**
 
-- **[[Java/Lua Hooks|Java-Lua-Hooks]]**
+**[[Java/Lua Hooks|Java-Lua-Hooks]]**
