@@ -82,6 +82,6 @@ Now, `trigger` is an object with only one function, called `repaint()`, which tr
 
 **Note:** if your function's argument count does not match the expected count, bad things happen.
 
-**Server Owners:** this is disabled by default for a reason - the painting code used here is executed on a separate thread painting thread that all consoles depend on, and can be exploited to freeze the server. Only enable this if you want to expose the internals of the Consoles plugin to your players.
+**Server owners:** this is disabled by default for a reason - the painting code used here is executed on a separate thread painting thread that all consoles depend on, and can be exploited to freeze the server. Only enable this if you want to expose the internals of the Consoles plugin to your players.
 
-**Threading Note:** there are some internal threading issues with this method of painting to the screen component.
+**Threading note:** there are some internal threading issues with this method of painting to the screen component.
