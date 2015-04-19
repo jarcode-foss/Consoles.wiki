@@ -1,4 +1,6 @@
-## **[[Home|Home]]**
+### **[[Home|Home]]**
+
+***
 
 ## Players
 
