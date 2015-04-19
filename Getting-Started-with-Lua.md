@@ -4,7 +4,7 @@ To start programming, make a computer, and place it down. Create a file using th
 
     > touch myprogram
 
-Then you can open up an editor for your new file:
+Then you can open up an editor for your new file (for how to use the editor, see [[this page|Text-Editor]]):
 
     > edit myprogram
 
