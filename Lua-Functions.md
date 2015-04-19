@@ -10,7 +10,7 @@ You can write to the console using `write(string)` and `print(string)`. These op
 
 Because all functions that call into Java code are mapped to Java types, you will get a runtime error upon passing the wrong argument type, even though passing another type to `print()` or `write()` is perfectly valid lua code. You will find this to be the case with many functions, as they expect certain types in order to be passed to a Java function.
 
-In computers, you can also use `printc(string)`, which allows you to use formatting color code like done here:
+In computers, you can also use `printc(string)`, which allows you to use formatting color codes like done here:
 
 ```printc("&aLook, I can type in green text!")```
 
