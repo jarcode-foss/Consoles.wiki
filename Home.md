@@ -24,3 +24,17 @@ Installation on normal servers is as simple as throwing the plugin jar into your
 
 For servers linked with BungeeCord, you will need to set `bungee-forward` in the `config.yml` to true, and then you will need to install the BungeeCord plugin build, and put that in your BungeeCord plugins folder. If you ignore this, your consoles will stop updating and bug out on clients that switch servers. This is due to a bug with the client that is circumvented by circulating and tracking different map IDs for each client.
 
+### Plugin Commands
+
+**Computer commands** (requires `computers.manage`):
+
+- `/computer list` lists all active computers
+- `/computer create [N/E/S/W] [hostname]` creates a computer facing the given direction, and using the given hostname
+- `/computer remove [hostname]` forcefully removes a computer
+
+**Image commands** (requires `consoles.image`):
+
+- `/im list` lists all images, and their indexes.
+- `/im create [N/E/S/W] [URL]` creates an image facing the given direction, and with the given URL
+- `/im remove [index]` removes an image at the given index
+
