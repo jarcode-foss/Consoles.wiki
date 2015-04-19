@@ -18,7 +18,7 @@ Once you've got that, you can place down the computer wherever you want, and sta
 
 - **[[Text Editing|Text-Editor]]**
 
-- **[[Computer Programming|Programming-with-Lua]]**
+- **[[Computer Programming|Lua-Functions]]**
 
 - **[[Graphics Programming|Graphics-with-Lua]]**
 
