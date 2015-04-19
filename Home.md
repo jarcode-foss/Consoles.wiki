@@ -16,9 +16,11 @@ Once you've got that, you can place down the computer wherever you want, and sta
 
 ### Players
 
-- **[[Text Editing|Text-Editor]]**
+- **[[Getting Started with Lua|Getting-Started-with-Lua]]**
 
-- **[[Computer Programming|Lua-Functions]]**
+- **[[Lua Functions|Lua-Functions]]**
+
+- **[[Text Editing|Text-Editor]]**
 
 - **[[Graphics Programming|Graphics-with-Lua]]**
 
