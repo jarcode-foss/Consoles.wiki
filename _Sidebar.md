@@ -10,6 +10,8 @@
 
 **[[Graphics Programming|Graphics-with-Lua]]**
 
+**[[Minesweeper Game|Minesweeper]]**
+
 ## Developers
 
 **[[API Overview|API-Overview]]**
