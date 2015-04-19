@@ -14,7 +14,7 @@ Where `index` is the index of the screen session you want to bind to. This will 
 
 The `buffer` object that is returned is your way of interacting with this component. There's multiple functions you can use from it:
 
-- `buffer:update(frame)` Sets the frame of this buffer and updates the component. More on this below.
+- `buffer:update(id)` Sets the frame of this buffer and updates the component. More on this below.
 
 - `buffer:poll()` Reads text input from this component, similar to the global `read()` function, except it only reads the text that has been already sent. It will return `nil` if no text has been added since the last time it was polled.
 
@@ -24,7 +24,7 @@ The `buffer` object that is returned is your way of interacting with this compon
 
 Once you're created your buffer, you can use `switchSession(index)` to change the index of the screen.
 
-Now, when you want to update the frame of your buffer, you will need to create a `frame` object to pass to the `buffer:update(frame)` method. This is done using the `screenFrame()` global function, which will return a frame object, with the following functions:
+Now, when you want to update the frame of your buffer, you will need to create a `frame` object, whose ID you will need to pass to the `buffer:update(id)` method. This is done using the `screenFrame()` global function, which will return a frame object, with the following functions:
 
 - `frame:set(x, y, c)` Sets the pixel at `(x,y)` to the color `c` (integer).
 
@@ -34,7 +34,13 @@ Now, when you want to update the frame of your buffer, you will need to create a
 
 - `frame:box(x, y, w, h, c)` Draws a box at `(x,y)` with the given width and height, using the color `c`.
 
-Modify to your heart's content, and then send it to your buffer using `buffer:update(frame)`.
+- `frame:id()` Returns the ID of the frame
+
+- `frame:getWidth()` Returns the width of the frame
+
+- `frame:getHeight()` Returns the height of the frame
+
+Modify to your heart's content, and then send it to your buffer using `buffer:update(frame.id())`.
 
 ### Custom Components
 
