@@ -101,10 +101,10 @@ This does _exactly_ the same thing, except we do it a different way:
 - `i = 0,9' tells the for loop to cycle between the values 0-9, and use the variable `i` to store the current count
 - `print("Counting: " .. i)` is just like it was before, a combination of the string `"Counting: "` and `i` being printed to the console
 
-### More Functions
+### More functions
 
 Consoles has a lot of functions unique to its computers. Check out **[[this page|Lua-Functions]]** for details about all the functions you can call for computers."
 
-### I already know what I'm doing, where's the hard stuff?
+### Where's the hard stuff?
 
 If you're feeling good about your programming skills, you can check out **[[graphics programming|Graphics-with-Lua]]** to be able to draw to the screen manually.
