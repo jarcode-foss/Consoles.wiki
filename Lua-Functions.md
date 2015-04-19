@@ -1,18 +1,6 @@
-In Consoles, there's programmable computers that have a very simple Lua API and interpreter (implemented via LuaJ), and can be hooked into game world events, and can interact with the computer's file-system, input, screen sessions, and input.
-
-To start programming, make a computer, and place it down. Create a file using the following:
-
-```touch myprogram```
-
-Then you can open up an editor for your new file:
-
-```edit myprogram```
-
-Now, you can write valid Lua code and have _most_ of the core language features work out of the box. This page won't teach you how to program in Lua.
-
 ## Arguments, input, and printing
 
-Computers have slightly different input and output handling, this is to allow for interrupting the program with `^c`, regardless of what the program is actually doing.
+Computers have slightly different input and output handling than normal in Lua, this is to allow for interrupting the program with `^c`, regardless of what the program is actually doing.
 
 You can read input using the `read()` function, which reads a single line of text from the terminal that the program belongs to. This works with any input device that has a driver that writes to the terminal. It will block until input is read, and then it is returned as a string.
 
