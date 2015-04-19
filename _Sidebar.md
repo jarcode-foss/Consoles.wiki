@@ -1,7 +1,5 @@
 ### **[[Home|Home]]**
-
 ***
-
 ## Players
 
 **[[Getting Started with Lua|Getting-Started-with-Lua]]**
