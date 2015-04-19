@@ -34,6 +34,8 @@ Now, when you want to update the frame of your buffer, you will need to create a
 
 - `frame:box(x, y, w, h, c)` Draws a box at `(x,y)` with the given width and height, using the color `c`.
 
+- `frame:len(text)` Returns the length (in pixels) of the text. Ignores color codes.
+
 - `frame:id()` Returns the ID of the frame
 
 - `frame:getWidth()` Returns the width of the frame
