@@ -44,7 +44,7 @@ Now, when you want to update the frame of your buffer, you will need to create a
 
 Modify to your heart's content, and then send it to your buffer using `buffer:update(frame.id())`.
 
-### Custom Components
+### Custom Components (advanced)
 
 Custom component painting must be enabled in the config file for computers before any of the below is possible, otherwise the `paint()` function will not exist in the global mappings. 
 
