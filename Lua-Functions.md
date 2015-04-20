@@ -39,7 +39,7 @@ You can see how many redstone blocks you have hooked up by using `redstoneLength
 
 ## Sounds
 
-You make make the computer make noises! In fact, you can make the computer create _any_ noise in minecraft:
+You may make the computer make noises! In fact, you can make the computer create _any_ noise in minecraft:
 
     sound("ANVIL_LAND", 2.0, 1.0)
 
