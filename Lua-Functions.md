@@ -37,9 +37,21 @@ This sets the first redstone block to active (redstone), and the second one to i
 
 You can see how many redstone blocks you have hooked up by using `redstoneLength()`
 
+## Sounds
+
+You make make the computer make noises! In fact, you can make the computer create _any_ noise in minecraft:
+
+    sound("ANVIL_LAND", 2.0, 1.0)
+
+`ANVIL_LAND` is a qualified `Sound` enum name from the Bukkit API itself, you can check out all the sounds on the [API docs](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html), as you'll bne able to use the same values here.
+
+`2.0` is the volume, and `1.0` is the pitch. You can play with these values to obtain the desired effect - maybe create some music!
+
 ## Waiting
 
 Sometimes you'll want to wait a while before executing another task. If you want to do this, you can use `sleep(integer)`, like `sleep(100)` to sleep for 100 miliseconds. Note that there is a minimum sleep period of ~10ms, and that the sleep isn't guaranteed to be very accurate (depends on the server OS).
+
+Also, an important note is that programs will terminate automatically if they are caught running for too long without waiting - so if you have an intensive program, make sure to set intervals where your program can sleep!
 
 ## Filesystem Programming
 
@@ -75,3 +87,11 @@ You would perform these operations on the blocks using the `:` operator in Lua, 
 ## Reflection
 
 Currently, reflection is minimal. If you want, you can get a list of registered functions from the function pool using `reflect()` (returns a string array).
+
+## Ignore Termination
+
+For password locks and other security-based applications, you might want to stop users from just typing `^c` to terminate your program. You can do this with:
+
+    ignoreTerminate(true)
+
+This will ignore termination signals from all devices, the only exception being the owner of the computer still being able to send `^c` codes themselves.
