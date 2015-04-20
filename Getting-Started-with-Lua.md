@@ -103,7 +103,7 @@ This does _exactly_ the same thing, except we do it a different way:
 
 ### More functions
 
-Consoles has a lot of functions unique to its computers. Check out **[[this page|Lua-Functions]]** for details about all the functions you can call for computers."
+Consoles has a lot of functions unique to its computers. Check out **[[this page|Lua-Functions]]** for details about all the functions you can call for computers.
 
 ### Where's the hard stuff?
 
