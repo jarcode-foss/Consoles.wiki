@@ -43,7 +43,7 @@ You may make the computer make noises! In fact, you can make the computer create
 
     sound("ANVIL_LAND", 2.0, 1.0)
 
-`ANVIL_LAND` is a qualified `Sound` enum name from the Bukkit API itself, you can check out all the sounds on the [API docs](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html), as you'll bne able to use the same values here.
+`ANVIL_LAND` is a qualified `Sound` enum name from the Bukkit API itself, you can check out all the sounds on the [API docs](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html), as you'll be able to use the same values here.
 
 `2.0` is the volume, and `1.0` is the pitch. You can play with these values to obtain the desired effect - maybe create some music!
 
