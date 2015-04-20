@@ -84,6 +84,12 @@ folders:
 
 You would perform these operations on the blocks using the `:` operator in Lua, like `file:write("Hello World!")`
 
+## Default Lua Packages
+
+By default, there is the `string`, `math` and `table` library, which are standard to Lua. The only additions are a handful of functions from Consoles and LuaJ for the math lib.
+
+There is no library for coroutines, and there will never be a coroutine library. These are simply not needed and expose the possibility of resource leaks on computers, so I've decided not to allow these.
+
 ## Reflection
 
 Currently, reflection is minimal. If you want, you can get a list of registered functions from the function pool using `reflect()` (returns a string array).
