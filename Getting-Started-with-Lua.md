@@ -101,6 +101,14 @@ This does _exactly_ the same thing, except we do it a different way:
 - `i = 0,9' tells the for loop to cycle between the values 0-9, and use the variable `i` to store the current count
 - `print("Counting: " .. i)` is just like it was before, a combination of the string `"Counting: "` and `i` being printed to the console
 
+### Main function
+
+While you can just write your program outside of a function, you can also declare a `main(args)` function, which will be ran when the program has been loaded, and after the chunk has been called:
+
+    function main(args)
+        print("This is in the main function!")
+    end
+
 ### More functions
 
 Consoles has a lot of functions unique to its computers. Check out **[[this page|Lua-Functions]]** for details about all the functions you can call for computers.
