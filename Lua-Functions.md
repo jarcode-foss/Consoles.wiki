@@ -47,6 +47,12 @@ You may make the computer make noises! In fact, you can make the computer create
 
 `2.0` is the volume, and `1.0` is the pitch. You can play with these values to obtain the desired effect - maybe create some music!
 
+You can also get a list of sounds using:
+
+    sounds = soundList()
+
+where `sounds` will be an array of Strings for all the available sounds.
+
 ## Waiting
 
 Sometimes you'll want to wait a while before executing another task. If you want to do this, you can use `sleep(integer)`, like `sleep(100)` to sleep for 100 miliseconds. Note that there is a minimum sleep period of ~10ms, and that the sleep isn't guaranteed to be very accurate (depends on the server OS).
@@ -84,11 +90,19 @@ folders:
 
 You would perform these operations on the blocks using the `:` operator in Lua, like `file:write("Hello World!")`
 
+You can also obtain information about the location of the program itself, using `programPath()` and `programDir()`, which both return strings for the path and directory of the program's location in the filesystem, respectively.
+
 ## Default Lua Packages
 
 By default, there is the `string`, `math` and `table` library, which are standard to Lua. The only additions are a handful of functions from Consoles and LuaJ for the math lib.
 
 There is no library for coroutines, and there will never be a coroutine library. These are simply not needed and expose the possibility of resource leaks on computers, so I've decided not to allow these.
+
+## Require
+
+The `require(string)` function allows you to compile and include a block of lua elsewhere on the computer. This function will first look in the `/lib` directory of the computer, and then will resort to looking in the folder that the current program is in.
+
+The require function, by default, will execute the main chunk of the file you include, so all function declarations, global variables, and other code that belongs to the root chunk of that file are executed. This is the same behaviour as the `require` function in normal Lua code.
 
 ## Reflection
 
