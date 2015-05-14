@@ -53,6 +53,46 @@ You can also get a list of sounds using:
 
 where `sounds` will be an array of Strings for all the available sounds.
 
+## Chest Programming
+
+You can hook up chests to your computer and manipulate, and even _craft_ with the items in linked chests. 
+
+To have a computer access a chest, place a chest directly behind the computer, then use:
+
+    chest = chest(0)
+
+The `chest(int)` function obtains the first chest linked to the computer (0, 1, 2, and so on), similarly to redstone blocks hooked up to a computer.
+
+The returned object has lots of cool functions, here they are:
+
+- `chest:amountAt(int)` returns the amount of items at the given inventory slot
+- `chest:typeAt(int)` returns the type of the item (as a string) at the given slot
+- `chest:size()` returns the amount of slots in the chest
+- `chest:move(int, chest)` moves the items from the given slot to another chest
+- `chest:move(int, chest, int)` does the same, but with an added parameter for the amount of items to move
+- `chest:craft(string)` attempts to craft the given item type with the materials in the chest
+- `chest:craft(string, int)` does the same, but with an added damage value parameter to further specify the item
+
+Chest slots start at the index 0, and all the way up to the size of the chest itself, minus one. So a chest with 27 slots will have values `0, 1, 2 ... 24, 25, 26`.
+
+The `move` and `craft` functions also have some special return values for what happened after these functions were executed:
+
+**move:**
+
+- returns `-1` is there is no item at the given slot
+- returns `-2` for invalid parameters
+- otherwise, it will return the amount of items moved
+
+**craft:**
+
+- returns `-1` for an invalid item name
+- returns `-2` for a item that exists, but is not craftable
+- returns `-3` for an item with an irregular crafting recipe (very rare, may happen with plugin conflicts)
+- returns `0` if there is not enough materials to craft the item
+- returns `1` if the item was successfully crafted
+
+Item names are fully-qualified Bukkit `Material` names, you can find a list of the names for these [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
+
 ## Waiting
 
 Sometimes you'll want to wait a while before executing another task. If you want to do this, you can use `sleep(integer)`, like `sleep(100)` to sleep for 100 miliseconds. Note that there is a minimum sleep period of ~10ms, and that the sleep isn't guaranteed to be very accurate (depends on the server OS).
