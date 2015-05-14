@@ -59,7 +59,7 @@ You can hook up chests to your computer and manipulate, and even _craft_ with th
 
 To have a computer access a chest, place a chest directly behind the computer, then use:
 
-    chest = chest(0)
+    chest = getChest(0)
 
 The `chest(int)` function obtains the first chest linked to the computer (0, 1, 2, and so on), similarly to redstone blocks hooked up to a computer.
 
