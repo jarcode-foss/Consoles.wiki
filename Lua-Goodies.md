@@ -17,5 +17,6 @@ You can create a static array using the following code:
 which will create an array of size 16.
 
 ## The `list` Library
+(since version `1.8-alpha`)
 
 There's a small library called `list` that you can use, it contains an implementation of a resizeable list in lua and a few helper functions. Check out its source code on a computer by opening `/lib/list`!
