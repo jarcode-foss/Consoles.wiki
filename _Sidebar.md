@@ -10,7 +10,11 @@
 
 **[[Graphics Programming|Graphics-with-Lua]]**
 
+**[[Network Programming|Networking]]**
+
 **[[Minesweeper Game|Minesweeper]]**
+
+**[[Lua Goodies|Lua Goodies]]**
 
 ## Developers
 
