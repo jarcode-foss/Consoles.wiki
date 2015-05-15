@@ -1,6 +1,7 @@
 There's a few goodies that are added to computers that normally don't exist with Lua.
 
 ## Static Arrays
+(since version `1.8-alpha`)
 
 Static arrays are like primitive arrays in Lua (which don't normally exist!). You can treat them like accessing a table with integral keys (`myArray[1]`, `myArray[2]` etc), however:
 
