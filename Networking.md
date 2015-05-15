@@ -1,4 +1,4 @@
-Networking with computers is made as easy as possible; all communication is done through _channels_, which are all identified by their own names. Computers are identified by their hostnames, and you can effectively communicate between scripts and computers using these channels.
+Networking with computers is made as easy as possible; all communication is done through _channels_, which are all identified by their own names. Computers are identified by their hostnames, and you can effectively communicate between scripts and computers using these channels (since version `1.8-alpha`).
 
 First off, here's some functions we can use to get information about our _own_ computer:
 
