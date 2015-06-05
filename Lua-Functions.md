@@ -37,6 +37,14 @@ This sets the first redstone block to active (redstone), and the second one to i
 
 You can see how many redstone blocks you have hooked up by using `redstoneLength()`
 
+**Redstone input (version 1.4-beta and higher)**
+
+Grabbing redstone input is just as easy as setting outputs. You can check for redstone inputs using:
+
+    on = redstoneInput(0)
+
+Which would check the _first solid block_ behind the computer, returning true if has redstone input, otherwise false. You can see the amount of blocks that can be powered that are behind your computer using `redstoneInputLength()`
+
 ## Sounds
 
 You may make the computer make noises! In fact, you can make the computer create _any_ noise in minecraft:
