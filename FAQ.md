@@ -1,0 +1,33 @@
+**"This plugin doesn't work on <version> of the server! Can you add support for my outdated server version?"**
+
+This plugin is very difficult to update for older server versions (due significant changes in NMS code), I have done extensive work to help with supporting multiple versions, but servers older than 1.8.3 will not get supported.
+
+**"The computers sometimes get stuck and I can't see it updating the screen, how can I fix this?"**
+
+If you are running BungeeCord, you need to setup the plugin specifically for BungeeCord servers. Please see the wiki.
+
+If you already configured Bungee forwarding for Consoles, and you're still running into occasional map glitches, try changing the starting-map-index value in the config.yml to a larger value. If you're running multiple servers with Consoles, make sure each server has a starting index at least 5000 apart.
+
+If you are not running BungeeCord, this is a bug, and you should find a way to reproduce it and report it!
+
+Technical note: this is a client-sided bug that the Consoles bukkit and bungee plugins attempts at circumventing. It is very difficult to fix this issue completely on BungeeCord servers.
+
+**"This plugin broke all my maps! I hate you!"**
+
+This plugin replaces map functionality - so, normal maps will not work with this plugin, alongside any other plugins that use maps. You can, however, use the map program built into the computers.
+
+**"How do I write a program that does X in a computer?"**
+
+Please, read the wiki. I spent a lot of time documenting most of the Lua functions in a manner that the average player could understand - do not ask questions that are easily answered by reading the wiki.
+
+**"I'm having troubles interacting with the computer, it doesn't register at some spots, why?"**
+
+This happens when you try to interact at the map borders with nothing in your hand while there is nothing behind your computer (this is an issue with the client not sending interact events). Try placing some blocks behind your computer or interacting with an item in your hand.
+
+**"Can I make a paid and/or closed-source plugin using Consoles?"**
+
+Yes and no. I licensed this under GPL for a reason, in which my goal was to keep all contributions viewable for everyone. You need to release the source code for your application, even if you're only using Consoles as an API:
+
+> If the program dynamically links plug-ins, and they make function calls to each other and share data structures, we believe they form a single program, which must be treated as an extension of both the main program and the plug-ins. In order to use the GPL-covered plug-ins, the main program must be released under the GPL or a GPL-compatible free software license, and that the terms of the GPL must be followed when the main program is distributed for use with these plug-ins.
+
+However, you can still sell your plugins on SpigotMC, or not release any binaries at all for your extensions. The only requirement is that you release the source code.
