@@ -1,3 +1,5 @@
+### Function Mapping
+
 As stated in the Lua programming page, Consoles uses LuaJ as its interpreter implementation. LuaJ is simple and powerful by itself, but there's also added function mapping in Consoles using lambdas from Java 8 and TypeTools to resolve types from lambdas.
 
 It's really easy to map a function in Java:
@@ -23,9 +25,17 @@ This, if the function is being executed from a program, will return the computer
 
 If you want to map objects for a specific program instead, you will need to do it using the pool from `InterpretedProgram` and `Lua.link(method, name, pool)`. See the source code for details.
 
-### Type mapping
+### Library Mapping
 
-- Primitive mapping does not work. You have to use the immutable wrapper classes like `Integer`, `Character` and `Short` for arguments in your java functions that are being mapped to lua functions.
+If you want to create a whole library, you have the option of using `LibraryCreator`, which can be used to create Lua libraries from a pure Java class. You do not need to use any of the LuaJ classes or map anything else out:
+
+    LibraryCreator.link(NetLibrary::new, "net", true);
+
+This is an example of how the `net` library is registered in Consoles. We pass `NetLibrary::new` to tell Consoles how to create an instance of your library, then `"net"` as the name of our library. The last argument tells Consoles whether this library should be restricted to privileged programs that have successfully ran `removeRestrictions()`.
+
+And that's it! All methods from the `NetLibrary` class are mapped as Lua functions and can be accessed from the `net` table. You can also safely return Java objects from your methods, and use `LuaValue` parameters (as a direct way to access a value), as well as `FunctionBind`, which is casted from a function argument in Lua.
+
+### Type mapping
 
 - You can read pure lua values if you have an argument parameter of type `LuaValue`, or an implementing class.
 
