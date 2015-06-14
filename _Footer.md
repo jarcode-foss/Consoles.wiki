@@ -1,0 +1,1 @@
+**notice**: Some of the documentation for Lua functions and APIs on this wiki are outdated. Use the in game `man` command to get information about programs, types, and functions in Lua (which will remain up to date!)
