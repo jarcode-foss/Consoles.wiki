@@ -23,6 +23,7 @@ For servers linked with BungeeCord, you will need to set `bungee-forward` in the
 - `/computer list` lists all active computers
 - `/computer create [N/E/S/W] [hostname]` creates a computer facing the given direction, and using the given hostname
 - `/computer remove [hostname]` forcefully removes a computer
+- `/computer give` gives you a computer
 
 **Image commands** (requires `consoles.image`):
 
