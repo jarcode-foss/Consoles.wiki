@@ -1,3 +1,5 @@
+**notice:** As of version `1.7-beta`, there is documentation for functions and types built into the computers. Use `man [function/type]` for up-to-date information. For a full function list, use the `functions` program.
+
 ## Arguments, input, and printing
 
 Computers have slightly different input and output handling than normal in Lua, this is to allow for interrupting the program with `^c`, regardless of what the program is actually doing.
@@ -151,10 +153,6 @@ There is no library for coroutines, and there will never be a coroutine library.
 The `require(string)` function allows you to compile and include a block of lua elsewhere on the computer. This function will first look in the `/lib` directory of the computer, and then will resort to looking in the folder that the current program is in.
 
 The require function, by default, will execute the main chunk of the file you include, so all function declarations, global variables, and other code that belongs to the root chunk of that file are executed. This is the same behaviour as the `require` function in normal Lua code.
-
-## Reflection
-
-Currently, reflection is minimal. If you want, you can get a list of registered functions from the function pool using `reflect()` (returns a string array).
 
 ## Ignore Termination
 
