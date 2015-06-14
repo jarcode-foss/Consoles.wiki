@@ -1,4 +1,4 @@
-**notice:** this is a very premature introduction to Lua. If you want to get a more comprehensive intro, check out the [official Lua docs](http://www.lua.org/pil/1.html)
+**notice:** this is a very premature introduction to Lua. If you want to get a more comprehensive intro, check out the [official Lua docs](http://www.lua.org/pil/1.html). Note some functions may behave slightly differently than their standard Lua counterparts.
 
 ***
 
