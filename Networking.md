@@ -25,7 +25,7 @@ In this case, we named our channel `mychannel`. The `registerChannel` function r
 Reading a message would be done like so:
 
     msg = channel:read()
-    print("message recieved: \"" .. msg + "\"")
+    print("message recieved: \"" .. msg .. "\"")
 
 ## Sending Messages
 
