@@ -42,7 +42,7 @@ Now, when you want to update the frame of your buffer, you will need to create a
 
 - `frame:getHeight()` Returns the height of the frame
 
-Modify to your heart's content, and then send it to your buffer using `buffer:update(frame.id())`.
+Modify to your heart's content, and then send it to your buffer using `buffer:update(frame:id())`.
 
 **Note:** since 1.7-alpha, you cannot make `buffer:update(id)` calls less than 100ms apart. If you try doing so, the function will wait until 100ms has passed. This does not mean there is a fixed framerate, the disply is _still_ updated on demand, but instead means the display cannot be updated at more than 10Hz.
 
