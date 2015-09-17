@@ -1,3 +1,5 @@
+**Notice:** as of version `1.0`, this requires a direct hook into the `consoles-computers` plugin.
+
 ### Function Mapping
 
 As stated in the Lua programming page, Consoles uses LuaJ as its interpreter implementation. LuaJ is simple and powerful by itself, but there's also added function mapping in Consoles using lambdas from Java 8 and TypeTools to resolve types from lambdas.
