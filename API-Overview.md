@@ -4,19 +4,23 @@ This API is a very simplified, component-based graphics system. Everything that 
 
 Painting and updating are also separate. Repaints happen as _little_ as possible, and are done to a buffer that is saved until the server stops. In fact, consoles are only painted _once_ for each context (player), so if you want to update the content on your canvas consistently, you will need to call `Canvas.repaint()` yourself. Be careful when calling and scheduling repaints, they are expensive methods, especially for large canvases!
 
-Updates (packets being sent to players) are handled internally, and you don't really need to touch them. These are sent much more frequently, but have minimal performance impact and are actually quite optimized. The underlying buffer for every canvas has _switches_ for every section (item frame) that ensure that only updated sections are sent off to players. The plugin also internally removes any buffer copies when sending packets, so the only performance impact is the packet serialization.
+### Using the API
 
-This API is also in progress. The core design of this API is complete, but wrappers for all the default components have not been completed.
+Make sure you are using the `consoles-api` module in your maven project, or just import the jar as a library in your project. Make sure that you *don't* package any of these API classes in your jar file, otherwise you will run into problems!
+
+If you want to make sure that the `consoles-core` plugin is installed on the server, you have two options:
+
+1) Use `depend: ConsolesLoader` in your `plugin.yml`. This will guarantee that your plugin loads after the core Consoles plugin does, and will prevent your plugin from loading if `consoles-core` is not installed.
+
+2) Check if the plugin is running by calling `Bukkit.getPluginManager().getPlugin("ConsolesCore")` - if it returns `null`, the plugin isn't there! This method should work fine, but if you are using `load: STARTUP` in your `plugin.yml`, you should use the first method in case the plugins load out of order.
 
 ### Coordinate system
 
 The coordinate system for consoles is simple. The origin is positioned at the top left corner, with positive `x` and `y` values going across and downwards. Each item frame contains a 128 x 128 pixel area, making canvas dimensions multiples of 128.
 
-When rendering/painting individual components, they are drawn relative to the origin of the component itself, _unless_ `CanvasGraphics.setRelative(false)` is set when implementing a `CanvasPainter`.
-
 ### Creating your own console
 
-Creating a custom console is _really_ easy:
+Creating a blank console is simple:
 
     Console console = new Console(BlockFace.NORTH, location, 4, 6);
     console.create();
@@ -59,7 +63,7 @@ This component paints a pattern of vertical lines, cycling through four random c
 This creates a new component builder for a component that is 50 x 60 pixels.
 
 	.listen((x, y, player) ->
-			Bukkit.getLogger().info(String.format("%s interacted with a console at (%d, %d)", player, x, y))
+			Bukkit.getLogger().info(String.format("%s interacted with a console at (%d, %d)", player.getName(), x, y))
 	)
 
 This registers a listener that logs a message when the player interacts with the console, using a lambda.
