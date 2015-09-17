@@ -1,6 +1,6 @@
 ### **[[Home|Home]]**
 
-## Players
+## Computers
 
 **[[Getting Started with Lua|Getting-Started-with-Lua]]**
 
