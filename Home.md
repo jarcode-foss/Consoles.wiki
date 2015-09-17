@@ -20,7 +20,7 @@ If you ignore installing the bungee plugin, your consoles will stop updating and
 
 ### Plugin Commands
 
-**Computer commands** (requires `computers.manage`):
+**Computer commands** (requires `computers.manage` and the `consoles-computers` plugin installed):
 
 - `/computer list` lists all active computers
 - `/computer create [N/E/S/W] [hostname]` creates a computer facing the given direction, and using the given hostname
