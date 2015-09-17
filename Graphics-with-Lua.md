@@ -46,44 +46,4 @@ Modify to your heart's content, and then send it to your buffer using `buffer:up
 
 **Note:** since 1.7-alpha, you cannot make `buffer:update(id)` calls less than 100ms apart. If you try doing so, the function will wait until 100ms has passed. This does not mean there is a fixed framerate, the disply is _still_ updated on demand, but instead means the display cannot be updated at more than 10Hz.
 
-### Custom Components (advanced)
-
-Custom component painting must be enabled in the config file for computers before any of the below is possible, otherwise the `paint()` function will not exist in the global mappings. 
-
-It is also recommended you have a decent knowledge of Lua and thread synchronization before doing any of this.
-
-To create your own screen component, you need to register a _paint function_ and a _listener function_, like so:
-
-    function myPaintFunction(g, context)
-        -- handle painting
-    end
-    
-    function myListenerFunction(x, y, context)
-        -- handle interaction
-    end
-
-These functions will be used to handle paint calls and interaction from players. They seem trivial, but the code you will need to write to have _safe_ implementations of these will be extensive. Each of these functions will be called in a separate thread (not a coroutine!), so **you will need to handle synchronization yourself**.
-
-- `g` is a Lua wrapper for `CanvasGraphics` from the Consoles API, and you have full access to every method from that class. Refer to the source code for method information.
-
-- `context` is a string that is simply the name of the player you are handling.
-
-- `x` and `y` are integers that represent the coordinates on the screen that is being interacted with.
-
-You can register these functions with the following code:
-
-    trigger = paint(index, myPaintFunction, myListenerFunction, bg)
-
-- `index` is the index of the screen you are binding a new component to, starting from one and ending at eight (inclusive).
-
-- `myPaintFunction` and `myListenerFunction` are the functions you just made
-
-- `bg` is an integer representing the background color.
-
-Now, `trigger` is an object with only one function, called `repaint()`, which triggers your new component to repaint with new frames.
-
-**Note:** if your function's argument count does not match the expected count, bad things happen.
-
-**Server owners:** this is disabled by default for a reason - the painting code used here is executed on a separate thread painting thread that all consoles depend on, and can be exploited to freeze the server. Only enable this if you want to expose the internals of the Consoles plugin to your players.
-
-**Threading note:** there are some internal threading issues with this method of painting to the screen component.
+_There used to be a tutorial here on custom/threaded rendering with Lua, but it has been since removed in version 1.0_
