@@ -16,6 +16,10 @@ Technical note: this is a client-sided bug that the Consoles bukkit and bungee p
 
 This plugin replaces map functionality - so, normal maps will not work with this plugin, alongside any other plugins that use maps. You can, however, use the map program built into the computers.
 
+**"Where are the computers? They are not working!"**
+
+Make sure you installed both the `consoles-core` and `consoles-computers` plugin.
+
 **"How do I write a program that does X in a computer?"**
 
 Please, read the wiki. I spent a lot of time documenting most of the Lua functions in a manner that the average player could understand - do not ask questions that are easily answered by reading the wiki.
@@ -26,8 +30,10 @@ This happens when you try to interact at the map borders with nothing in your ha
 
 **"Can I make a paid and/or closed-source plugin using Consoles?"**
 
-Yes and no. I licensed this under GPL for a reason, in which my goal was to keep all contributions viewable for everyone. You need to release the source code for your application, even if you're only using Consoles as an API:
+If you are using the `consoles-api` module in your own code, you are free to keep your code closed-source and may sell the final product, as `consoles-api` is licensed under LGPL.
+
+If you are linking directly under `consoles-core` or `consoles-computers`, then you are obligated to release your source code along with your binaries, as per the GPL requirements:
 
 > If the program dynamically links plug-ins, and they make function calls to each other and share data structures, we believe they form a single program, which must be treated as an extension of both the main program and the plug-ins. In order to use the GPL-covered plug-ins, the main program must be released under the GPL or a GPL-compatible free software license, and that the terms of the GPL must be followed when the main program is distributed for use with these plug-ins.
 
-However, you can still sell your plugins on SpigotMC, or not release any binaries at all for your extensions. The only requirement is that you release the source code.
+However, you are allowed to sell your code regardless of what module you link against.
