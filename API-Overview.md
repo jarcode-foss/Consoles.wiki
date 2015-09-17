@@ -8,11 +8,11 @@ Make sure you are using the `consoles-api` module in your maven project, or just
 
 If you want to make sure that the `consoles-core` plugin is installed on the server, you have two options:
 
-1) **(reccomended)** Use the [ConsolesFetcher](https://github.com/wacossusca34/Consoles/blob/master/consoles-fetcher/src/main/java/ca/jarcode/fetcher/ConsolesFetcher.java) class in you own code (just copy it over!) and run `ConsolesFetcher.install(plugin, "1.0")`. This will install a specific version of `consoles-core` if one doesn't already exist.
+1 **(reccomended)** - Use the [ConsolesFetcher](https://github.com/wacossusca34/Consoles/blob/master/consoles-fetcher/src/main/java/ca/jarcode/fetcher/ConsolesFetcher.java) class in you own code (just copy it over!) and run `ConsolesFetcher.install(plugin, "1.0")`. This will install a specific version of `consoles-core` if one doesn't already exist.
 
-2) Use `depend: [ConsolesLoader]` in your `plugin.yml`. This will guarantee that your plugin loads after the core Consoles plugin does, and will prevent your plugin from loading if `consoles-core` is not installed.
+2 - Use `depend: [ConsolesLoader]` in your `plugin.yml`. This will guarantee that your plugin loads after the core Consoles plugin does, and will prevent your plugin from loading if `consoles-core` is not installed.
 
-3) Check if the plugin is running by calling `Bukkit.getPluginManager().getPlugin("ConsolesCore")` - if it returns `null`, the plugin isn't there! This method should work fine, but if you are using `load: STARTUP` in your `plugin.yml`, you should use the second method in case the plugins load out of order.
+3 - Check if the plugin is running by calling `Bukkit.getPluginManager().getPlugin("ConsolesCore")` - if it returns `null`, the plugin isn't there! This method should work fine, but if you are using `load: STARTUP` in your `plugin.yml`, you should use the second method in case the plugins load out of order.
 
 ### Coordinate system
 
