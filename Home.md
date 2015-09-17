@@ -14,7 +14,9 @@ Check out [[Getting Started with Lua|Getting-Started-with-Lua]] for learning how
 
 Installation on normal servers is pretty simple, just install the `consoles-core` and `consoles-computers` plugin. If you don't want computers, skip installing the computers plugin.
 
-For servers linked with BungeeCord, you will need to set `bungee-forward` in the `config.yml` to true, and then you will need to install the `consoles-bungee` plugin (put it in your BungeeCord plugins folder). If you ignore this, your consoles will stop updating and bug out on clients that switch servers.
+**For servers linked with BungeeCord:** you will need to set `bungee-forward` in `console.core`'s `config.yml` to true, and then you will need to install the `consoles-bungee` plugin (put it in your BungeeCord plugins folder).
+
+If you ignore installing the bungee plugin, your consoles will stop updating and bug out on clients that switch servers!
 
 ### Plugin Commands
 
