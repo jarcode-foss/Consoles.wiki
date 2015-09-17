@@ -8,7 +8,7 @@ This plugin is very difficult to update for older server versions (due significa
 
 **"The computers sometimes get stuck and I can't see it updating the screen, how can I fix this?"**
 
-If you are running BungeeCord, you need to setup the plugin specifically for BungeeCord servers. Please see the wiki.
+If you are running BungeeCord, you need to setup the plugin specifically for BungeeCord servers. Please see the home wiki page for information.
 
 If you already configured Bungee forwarding for Consoles, and you're still running into occasional map glitches, try changing the starting-map-index value in the config.yml to a larger value. If you're running multiple servers with Consoles, make sure each server has a starting index at least 5000 apart.
 
