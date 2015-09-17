@@ -1,5 +1,7 @@
 
-Any code called outside of the `jarcode.consoles.api` package is not guaranteed to provide any sort of version compatibility, and the method/class structure may change at any time. It is recommended that you only use API classes and functionality.
+Any code called outside of the `ca.jarcode.consoles.api` package is not guaranteed to provide any sort of version compatibility, and the method/class structure may change at any time. It is recommended that you only use API classes and functionality.
+
+You can build strictly against the API by only using the `consoles-api` maven module, which is the recommended way to use this API.
 
 ### Class structure:
 
