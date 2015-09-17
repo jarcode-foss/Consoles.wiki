@@ -20,10 +20,6 @@ Technical note: this is a client-sided bug that the Consoles bukkit and bungee p
 
 This plugin replaces map functionality - so, normal maps will not work with this plugin, alongside any other plugins that use maps. You can, however, use the map program built into the computers.
 
-**"How do I write a program that does X in a computer?"**
-
-Please, read the wiki. I spent a lot of time documenting most of the Lua functions in a manner that the average player could understand - do not ask questions that are easily answered by reading the wiki.
-
 **"I'm having troubles interacting with the computer, it doesn't register at some spots, why?"**
 
 This happens when you try to interact at the map borders with nothing in your hand while there is nothing behind your computer (this is an issue with the client not sending interact events). Try placing some blocks behind your computer or interacting with an item in your hand.
