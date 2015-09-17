@@ -2,8 +2,6 @@
 
 This API is a very simplified, component-based graphics system. Everything that paints to a console (with the exception for background data) is done by components. Components can either belong to the root console, or a container (which may have layout managers, depending on the container).
 
-Painting and updating are also separate. Repaints happen as _little_ as possible, and are done to a buffer that is saved until the server stops. In fact, consoles are only painted _once_ for each context (player), so if you want to update the content on your canvas consistently, you will need to call `Canvas.repaint()` yourself. Be careful when calling and scheduling repaints, they are expensive methods, especially for large canvases!
-
 ### Using the API
 
 Make sure you are using the `consoles-api` module in your maven project, or just import the jar as a library in your project. Make sure that you *don't* package any of these API classes in your jar file, otherwise you will run into problems!
@@ -95,6 +93,8 @@ Once you've created your new custom component, you can add it to the console by 
     console.getCanvas().putComponent(10, 20, comp);
 
 This would place your new component at (10, 20) on your console, all you need to call is `console.repaint()`, and you're good to go!
+
+**Note:** repainting your console is expensive! Only use this when the content on your console changes.
 
 ### Alternative component and container creation
 
