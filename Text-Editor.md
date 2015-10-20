@@ -16,4 +16,6 @@ There's a handful of other commands:
 - `/-s` adds a space
 - `/-t` adds four spaces (tab)
 
-That's pretty much it!
+There's also a configuration file for the editor in each computer at `/etc/edit/config`. It's parsed as lua code, so it should be pretty straightforward to edit.
+
+You can also remove color formatting in the editor by launching it with `-s`, which strips all formatting.
