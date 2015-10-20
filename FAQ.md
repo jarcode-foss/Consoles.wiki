@@ -2,7 +2,7 @@
 
 Make sure you installed both the `consoles-core` _and_ the `consoles-computers` plugin.
 
-**"This plugin doesn't work on <version> of the server! Can you add support for my outdated server version?"**
+**"This plugin doesn't work on \<version\> of the server! Can you add support for my outdated server version?"**
 
 This plugin is very difficult to update for older server versions (due significant changes in NMS code), I have done extensive work to help with supporting multiple versions, but servers older than 1.8.3 will not get supported.
 
