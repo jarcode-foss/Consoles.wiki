@@ -6,6 +6,17 @@ Make sure you installed both the `consoles-core` _and_ the `consoles-computers` 
 
 This plugin is very difficult to update for older server versions (due significant changes in NMS code), I have done extensive work to help with supporting multiple versions, but servers older than 1.8.3 will not get supported.
 
+**The `consoles-computers` plugin does not work on Windows!**
+
+Too bad - most servers are running Linux and there are a few issues with porting:
+
+- the native code uses pthreads, windows not not have POSIX threads.
+- the native code uses linux-specific library functions (`dlfcn.h`)
+- various gcc-specific attributes are used (and relied on) in the code
+- I could care less about windows users
+
+If someone is interested in adding Windows support, I have added the necessary support on the Java side of things, but you will need to create your own build scripts and library/thread handling in C.
+
 **"The computers sometimes get stuck and I can't see it updating the screen, how can I fix this?"**
 
 If you are running BungeeCord, you need to setup the plugin specifically for BungeeCord servers. Please see the home wiki page for information.
