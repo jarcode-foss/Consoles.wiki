@@ -13,7 +13,7 @@ Too bad - most servers are running Linux and there are a few issues with porting
 - the native code uses pthreads, windows not not have POSIX threads.
 - the native code uses linux-specific library functions (`dlfcn.h`)
 - various gcc-specific attributes are used (and relied on) in the code
-- I could care less about windows users
+- I couldn't care less about windows users
 
 If someone is interested in adding Windows support, I have added the necessary support on the Java side of things, but you will need to create your own build scripts and library/thread handling in C.
 
