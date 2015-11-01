@@ -2,15 +2,15 @@ Consoles is a massive project, and further more the `consoles-computers` plugin 
 
 So, if you run into an issue, you should collect all the information you can and create an issue.
 
-###If one of the consoles plugins throws and exception
+###Exceptions
 
 If one of the plugins throws an exception, you should report it (and what you did to cause it). However, the `consoles-computers` debug mode also allows you to see internal exceptions that happen in Lua programs, most of which are likely caused by misusing an internal function or a runtime error.
 
-###If there is unintended behaviour
+###Unintended Behaviour
 
 This involves issues with calling certain Lua functions and working with certain types, working with the core Java API, or anything else that is not working the way you think it should be, report it with **lots of information**.
 
-###If `consoles-computers` crashes your JVM
+###JVM Crashes
 
 `consoles-computers` is special, since a portion of the code is run outside of the JVM. You can run into much more severe exceptions because of this, notably segmentation faults (SIGSEGV) - causing your entire JVM to crash. There are two things you can do to help me fix these issues:
 
