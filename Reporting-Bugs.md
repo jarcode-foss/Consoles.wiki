@@ -12,6 +12,8 @@ This involves issues with calling certain Lua functions and working with certain
 
 ###JVM Crashes
 
+note: this assumes you are on Linux
+
 `consoles-computers` is special, since a portion of the code is run outside of the JVM. You can run into much more severe exceptions because of this, notably segmentation faults (SIGSEGV) - causing your entire JVM to crash. There are three things you can do to help me fix these issues:
 
 - **Debug the application with GDB.** You can actually do this by enabling `debug-hook` and changing `debug-command` to your liking, the default command will open a new terminal with a GDB session attached. If you are on a server with no X environment, then you will probably will want to change it to use `screen` or some other terminal multiplexer. Once you are attached, you should:
