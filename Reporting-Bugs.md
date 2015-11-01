@@ -10,8 +10,7 @@ If one of the plugins throws an exception, you should report it (and what you di
 
 This involves issues with calling certain Lua functions and working with certain types, working with the core Java API, or anything else that is not working the way you think it should be, report it with **lots of information**.
 
-###JVM Crashes
-(assuming you are on Linux)
+###JVM Crashes (Linux)
 
 `consoles-computers` is special, since a portion of the code is run outside of the JVM. You can run into much more severe exceptions because of this, notably segmentation faults (SIGSEGV) - causing your entire JVM to crash. There are three things you can do to help me fix these issues:
 
@@ -28,3 +27,7 @@ This involves issues with calling certain Lua functions and working with certain
 - **Provide a core dump** (the JVM will produce one). The location of a core dump after a crash entirely depends on your platform. Most linux distributions actually have some system for handling application crashes and core dumps (like Ubuntu), so you may actually have to change some settings to produce and find core dumps.
 
 Providing all of the above is a sure way to get the issue fixed.
+
+### JVM Crashes (Windows/OSX)
+
+If you are running into JVM crashes on another platform (there are some `consoles-computers` builds for other platforms), revert to using the `luaj` interpreter instead of `luajit` or `lua`. Issues will the native layer for non-linux platforms will be closed.
