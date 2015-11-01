@@ -1,7 +1,5 @@
 ### **[[Home|Home]]**
 
-### **[[Reporting Bugs|Reporting-Bugs]]**
-
 ## Computers
 
 **[[Getting Started with Lua|Getting-Started-with-Lua]]**
@@ -29,3 +27,5 @@
 ## Server owners
 
 **[[Frequently Asked Questions|FAQ]]**
+
+**[[Reporting Bugs|Reporting-Bugs]]**
