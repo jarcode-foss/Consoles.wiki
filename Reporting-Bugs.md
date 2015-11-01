@@ -22,7 +22,7 @@ This involves issues with calling certain Lua functions and working with certain
 
     - when the server crashes, GDB will catch it and halt the application again. Type `bt` to get a backtrace, then submit an issue with the contents of your backtrace, and **everything you did to cause it**.
 
-- **Run the server with -Xcheck:jni**. This will cause your JVM to check for issues with JNI calls, and will throw an exception if it finds an issue (and will likely send a SIGABRT). While the stack trace is generally unhelpful (it will only trace up to a `native` method call), the type and message from the exception can be.
+- **Run the server with `-Xcheck:jni`**. This will cause your JVM to check for issues with JNI calls, and will throw an exception if it finds an issue (and will likely send a SIGABRT). While the stack trace is generally unhelpful (it will only trace up to a `native` method call), the type and message from the exception can be.
 
 - **Provide a core dump** (the JVM will produce one). The location of a core dump after a crash entirely depends on your platform. Most linux distributions actually have some system for handling application crashes and core dumps (like Ubuntu), so you may actually have to change some settings to produce and find core dumps.
 
