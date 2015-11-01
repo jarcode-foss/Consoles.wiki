@@ -4,7 +4,7 @@ So, if you run into an issue, you should collect all the information you can and
 
 ###Exceptions
 
-If one of the plugins throws an exception, you should report it (and what you did to cause it). However, the `consoles-computers` debug mode also allows you to see internal exceptions that happen in Lua programs, most of which are likely caused by misusing an internal function or a runtime error.
+If one of the plugins throws an exception, you should report it (and what you did to cause it). Keep in mind the `consoles-computers` debug mode also allows you to see internal exceptions that happen in Lua programs, most of which are likely caused by misusing an internal function or a runtime error, so try not to falsely report those.
 
 ###Unintended Behaviour
 
