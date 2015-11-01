@@ -11,8 +11,7 @@ If one of the plugins throws an exception, you should report it (and what you di
 This involves issues with calling certain Lua functions and working with certain types, working with the core Java API, or anything else that is not working the way you think it should be, report it with **lots of information**.
 
 ###JVM Crashes
-
-note: this assumes you are on Linux
+(assuming you are on Linux)
 
 `consoles-computers` is special, since a portion of the code is run outside of the JVM. You can run into much more severe exceptions because of this, notably segmentation faults (SIGSEGV) - causing your entire JVM to crash. There are three things you can do to help me fix these issues:
 
