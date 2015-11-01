@@ -24,7 +24,7 @@
 
 **[[Java/Lua Hooks|Java-Lua-Hooks]]**
 
-## Server Admins
+## Server Owners
 
 **[[Frequently Asked Questions|FAQ]]**
 
