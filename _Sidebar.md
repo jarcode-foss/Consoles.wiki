@@ -1,5 +1,7 @@
 ### **[[Home|Home]]**
 
+### **[[Reporting Bugs|Reporting-Bugs]]**
+
 ## Computers
 
 **[[Getting Started with Lua|Getting-Started-with-Lua]]**
