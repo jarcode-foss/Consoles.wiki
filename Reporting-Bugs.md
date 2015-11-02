@@ -30,4 +30,4 @@ Providing all of the above is a sure way to get the issue fixed.
 
 ### JVM Crashes (Windows/OSX)
 
-If you are running into JVM crashes on another platform (there are some `consoles-computers` builds for other platforms), revert to using the `luaj` interpreter instead of `luajit` or `lua`. Issues will the native layer for non-linux platforms will be closed.
+If you are running into JVM crashes on another platform (there are some `consoles-computers` builds for other platforms), revert to using the `luaj` interpreter instead of `luajit` or `lua`. Issues with the native layer for non-linux platforms will be closed.
