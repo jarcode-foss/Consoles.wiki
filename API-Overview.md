@@ -22,8 +22,10 @@ The coordinate system for consoles is simple. The origin is positioned at the to
 
 Creating a blank console is simple:
 
-    Console console = new Console(BlockFace.NORTH, location, 4, 6);
-    console.create();
+```java
+Console console = new Console(BlockFace.NORTH, location, 4, 6);
+console.create();
+```
 
 Let's break this down:
 
@@ -40,49 +42,58 @@ Components are created using a `CanvasComponentBuilder`, which helps make the cr
 
 Here's a simple example of a custom component:
 
-
-	byte[] colors = new byte[4];
-	CanvasComponent comp = console.newComponent(50, 60).listen((x, y, player) ->
-			Bukkit.getLogger().info(String.format("%s interacted with a console at (%d, %d)", player, x, y))
-	).construct(component -> {
-		Random random = new Random();
-		for (int index = 0; index < 4; index++)
-			colors[index] = (byte) (random.nextInt(139) + 4);
-	}).painter((g, context) -> {
-		for (int x = 0; x < g.getWidth(); x++) {
-			for (int y = 0; y < g.getHeight(); y++) {
-				g.draw(x, y, colors[x % 4]);
-			}
+```java
+byte[] colors = new byte[4];
+CanvasComponent comp = console.newComponent(50, 60).listen((x, y, player) ->
+		Bukkit.getLogger().info(String.format("%s interacted with a console at (%d, %d)", player, x, y))
+).construct(component -> {
+	Random random = new Random();
+	for (int index = 0; index < 4; index++)
+		colors[index] = (byte) (random.nextInt(139) + 4);
+}).painter((g, context) -> {
+	for (int x = 0; x < g.getWidth(); x++) {
+		for (int y = 0; y < g.getHeight(); y++) {
+			g.draw(x, y, colors[x % 4]);
 		}
-	}).create();
+	}
+}).create();
+```
 
 This component paints a pattern of vertical lines, cycling through four random colours, and listens to player interaction. Let's briefly break this down:
 
-    console.newComponent(50, 60)
+```java
+console.newComponent(50, 60)
+```
 
 This creates a new component builder for a component that is 50 x 60 pixels.
 
-	.listen((x, y, player) ->
-			Bukkit.getLogger().info(String.format("%s interacted with a console at (%d, %d)", player.getName(), x, y))
-	)
+```java
+.listen((x, y, player) ->
+		Bukkit.getLogger().info(String.format("%s interacted with a console at (%d, %d)", player.getName(), x, y))
+)
+```
 
 This registers a listener that logs a message when the player interacts with the console, using a lambda.
 
-	.construct(component -> {
-		Random random = new Random();
-		for (int index = 0; index < 4; index++)
-			colors[index] = (byte) (random.nextInt(139) + 4);
-	})
+```java
+.construct(component -> {
+	Random random = new Random();
+	for (int index = 0; index < 4; index++)
+		colors[index] = (byte) (random.nextInt(139) + 4);
+})
+```
 
 This registers _construction_ code, which is ran when the component is instantiated. In this lambda, we select four random colors and store them in the `colors` byte array. There are 139 colors for maps in minecraft, and they are offset by 4.
 
-	.painter((g, context) -> {
-		for (int x = 0; x < g.getWidth(); x++) {
-			for (int y = 0; y < g.getHeight(); y++) {
-				g.draw(x, y, colors[x % 4]);
-			}
+```java
+.painter((g, context) -> {
+	for (int x = 0; x < g.getWidth(); x++) {
+		for (int y = 0; y < g.getHeight(); y++) {
+			g.draw(x, y, colors[x % 4]);
 		}
-	})
+	}
+})
+```
 
 And here's where the work is done. This registers a `CanvasPainter` for this component builder. In this painter, we use `CanvasGraphis`'s methods, `getHeight()` and `getWidth()`, to iterate through the component's area. Then we use `draw(x, y, colors[x % 4])` to draw at position (x, y) with the given color.
 
@@ -92,7 +103,9 @@ We finish off our component with `create()`, and that's it! You may have noticed
 
 Once you've created your new custom component, you can add it to the console by accessing its `Canvas`:
 
-    console.getCanvas().putComponent(10, 20, comp);
+```java
+console.getCanvas().putComponent(10, 20, comp);
+```
 
 This would place your new component at (10, 20) on your console, all you need to call is `console.repaint()`, and you're good to go!
 
